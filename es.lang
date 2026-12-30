@@ -1,0 +1,12 @@
+# UTF-8 translations
+header.tag=Reino de ONVA / Sistema Financiero
+header.sub=Moneda estándar · Actualización cada 30 segundos · Semilla: Días hasta 7000
+rate.label.days=Faltan días para las 7000
+rate.label.updated=Última actualización
+sec.converter=convertidor de moneda
+sec.market=Precio de mercado ONVA
+sec.chart=Gráfico de tarifas (en tiempo real)
+chart.aria=!abyaren gráfico de transición de tasas en tiempo real
+chart.fallback=Tendencias de tarifas
+footer.live=EN VIVO · Actualizado cada 30 segundos
+footer.copy=© 1928–2045 Reino de ONVA

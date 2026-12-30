@@ -1,0 +1,12 @@
+# UTF-8 translations
+header.tag=مملكة ONVA / النظام المالي
+header.sub=العملة القياسية · التحديث كل 30 ثانية · البذور: أيام حتى 7000
+rate.label.days=باقي يوم على 7000
+rate.label.updated=آخر تحديث
+sec.converter=محول العملات
+sec.market=سعر السوق أونفا
+sec.chart=الرسم البياني للسعر (في الوقت الحقيقي)
+chart.aria=!abyaren الرسم البياني لمعدل التحول في الوقت الحقيقي
+chart.fallback=اتجاهات الأسعار
+footer.live=بث مباشر · يتم تحديثه كل 30 ثانية
+footer.copy=© 1928–2045 مملكة ONVA

@@ -1,0 +1,12 @@
+# UTF-8 translations
+header.tag=ONVA 왕국 / 금융 시스템
+header.sub=표준 통화 · 30초마다 갱신 · 시드: 7000년까지의 일수
+rate.label.days=7000년까지 남은 일수
+rate.label.updated=최종 업데이트
+sec.converter=통화 변환기
+sec.market=ONVA 마켓 가격
+sec.chart=요율 차트(실시간)
+chart.aria=! abyaren의 실시간 속도 변화 그래프
+chart.fallback=요율 변화
+footer.live=LIVE · 30초마다 업데이트
+footer.copy=© 1928-2045 ONVA 왕국

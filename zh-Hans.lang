@@ -1,0 +1,12 @@
+# UTF-8 translations
+header.tag=ONVA王国/金融系统
+header.sub=标准货币·每30秒更新·种子：天到7000
+rate.label.days=距离 7000 还剩几天
+rate.label.updated=最后更新
+sec.converter=货币转换器
+sec.market=ONVA市场价格
+sec.chart=费率图表（实时）
+chart.aria=!ayaren 实时速率转换图
+chart.fallback=费率趋势
+footer.live=直播 · 每 30 秒更新一次
+footer.copy=© 1928–2045 ONVA 王国
